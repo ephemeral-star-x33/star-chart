@@ -1,15 +1,33 @@
 # The Sol Neighborhood
 
-A visual map of 260 star systems within 30 light-years of the Solar System. The chart shows an enlarged 3D view, with the Sol System at the origin. Positions are based on J2000 equatorial coordinates converted to Cartesian light-year coordinates.
+An interactive 3D map of 260 star systems within 30 light-years of the Solar System. The Sun sits at the origin; orbit the view to explore the stellar neighborhood from different angles.
 
-## Star chart
+## Original image star chart
 
 ![The Sol Neighborhood star chart](sol-neighborhood-star-chart.png)
 
-## Reference data
+## Star chart as web app
 
-The `data/` directory contains the source catalog PDFs:
+From the repository directory, start a local web server:
 
-- [List of nearest stars](data/List_of_nearest_stars.pdf)
-- [Star systems 20–25 light-years away](data/List_of_star_systems_within_20–25_light-years.pdf)
-- [Star systems 25–30 light-years away](data/List_of_star_systems_within_25–30_light-years.pdf)
+```bash
+python -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+
+## Catalog and coordinates
+
+`data/star-systems.json` contains the 260 plotted systems. The data was extracted from the included nearest-star and 20–25 / 25–30 light-year catalog PDFs. Each entry includes its catalog distance, J2000 right ascension and declination, spectral type, and constellation.
+
+The app converts the catalog coordinates to Cartesian light-year coordinates using **x = d cos(δ) cos(α)**, **y = d cos(δ) sin(α)**, and **z = d sin(δ)**, where *d* is distance, *α* is right ascension, and *δ* is declination. Systems with multiple stars are represented by the single position listed for that system in the catalog; individual stellar orbits are not plotted.
+
+To regenerate the JSON from the PDFs, install `pdfplumber` and run `python scripts/build-star-data.py`.
+
+## Files
+
+- `index.html`, `app.css`, and `app.js` — the interactive 3D map.
+- `data/star-systems.json` — the plotted star-system data.
+- `data/` — source catalog PDFs.
+- `sol-neighborhood-star-chart.png` — the original static chart.

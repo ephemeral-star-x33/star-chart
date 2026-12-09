@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080d17" />
+    <meta name="description" content="Explore 260 nearby star systems in an interactive 3D map centered on the Solar System." />
+    <title>Local Space - Interactive 3D Map</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="The Sol Neighborhood home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>LOCAL<span class="brand-light"></span>SPACE</span>
+        </a>
+        <div class="topbar-right"><span class="live-dot"></span><span>30 LIGHT YEARS DISTANCE</span><span class="topbar-divider"></span><span class="topbar-version">SOL SYSTEM 0, 0, 0</span></div>
+      </header>
+
+      <main>
+        <section class="workspace" aria-label="Interactive star map">
+          <div class="map-column">
+            <div class="map-toolbar">
+              <label class="search-box" for="search">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"></circle><path d="m13 13 4 4"></path></svg>
+                <input id="search" type="search" placeholder="Find a star system…" autocomplete="off" />
+                <kbd>/</kbd>
+              </label>
+              <div class="map-actions">
+                <label class="distance-control" for="distance-range"><span>RANGE</span><input id="distance-range" type="range" min="5" max="30" value="30" step="1" /><strong id="range-value">30 ly</strong></label>
+                <button class="icon-button" id="labels-toggle" type="button" aria-pressed="true" aria-label="Toggle star labels" title="Show the same navigation star labels at every zoom level">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h9"></path></svg><span>Labels</span>
+                </button>
+                <button class="icon-button reset-button" id="reset-view" type="button" title="Reset camera view">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.3 8a6.8 6.8 0 1 1 .1 4M3 3.8v4.5h4.5"></path></svg><span>Reset</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="scene-wrap" id="scene-wrap">
+              <canvas id="scene" aria-label="3D map of nearby star systems. Drag to orbit, scroll to zoom, and select a point for details."></canvas>
+              <div class="scene-vignette" aria-hidden="true"></div>
+              <div class="scene-topline"><span><i class="tiny-sun"></i> SOL SYSTEM <b>0, 0, 0</b></span><span class="scene-coordinate" id="scene-coordinate" aria-live="polite">COORDINATES —</span></div>
+              <div class="scene-bottomline"><span id="visible-count">260 SYSTEMS IN VIEW</span><span>DRAG TO ORBIT <b>·</b> SCROLL TO ZOOM <b>·</b> SHIFT + DRAG TO PAN</span></div>
+              <div class="loading-state" id="loading">Loading star catalog<span>·</span><span>·</span><span>·</span></div>
+            </div>
+
+            <div class="map-footer">
+              <div class="legend" aria-label="Star type legend">
+                <span><i class="legend-dot blue"></i>Main Sequence Star (O, B, A, F, G, K)</span>
+                <span><i class="legend-dot red"></i>Red Dwarf (M)</span>
+                <span><i class="legend-dot amber"></i>Brown Dwarf (L, T, Y)</span>
+                <span><i class="legend-dot white"></i>White Dwarf (D)</span>
+              </div>
+              <div class="axis-key"><span class="axis-x">X</span><span class="axis-y">Y</span><span class="axis-z">Z</span><span>RA 0° · RA 90° · North</span></div>
+            </div>
+          </div>
+
+          <aside class="details-panel">
+            <section class="selected-card" aria-live="polite">
+              <div class="panel-kicker"><span>SELECTED SYSTEM</span><span class="selection-index" id="selection-index">—</span></div>
+              <div class="selected-heading"><span class="selected-marker" id="selected-marker"></span><div><h2 id="selected-name">Select a star</h2><p id="selected-subtitle">Choose a point in the map</p></div></div>
+              <div class="detail-grid">
+                <div><span>DISTANCE</span><strong id="detail-distance">—</strong></div>
+                <div><span>SPECTRAL TYPE</span><strong id="detail-spectral">—</strong></div>
+                <div><span>RIGHT ASCENSION</span><strong id="detail-ra">—</strong></div>
+                <div><span>DECLINATION</span><strong id="detail-dec">—</strong></div>
+              </div>
+              <div class="detail-coordinate"><span>POSITION FROM SOL</span><code id="detail-position">x — &nbsp; y — &nbsp; z —</code></div>
+            </section>
+          </aside>
+
+          <aside class="catalog-panel" aria-label="Nearby star systems catalog">
+              <div class="catalog-heading"><div><p class="panel-kicker">NEARBY SYSTEMS</p><h2>FULL STAR CATALOG</h2></div></div>
+              <div class="catalog-list" id="catalog-list" role="listbox" aria-label="Star systems"></div>
+              <div class="catalog-empty" id="catalog-empty" hidden>No systems match this search.</div>
+          </aside>
+        </section>
+
+      </main>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
