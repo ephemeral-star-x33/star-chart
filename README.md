@@ -2,11 +2,9 @@
 
 An interactive 3D map of 260 star systems within 30 light-years of the Solar System. The Sun sits at the origin; orbit the view to explore the stellar neighborhood from different angles.
 
-## Original image star chart
-
 ![The Sol Neighborhood star chart](sol-neighborhood-star-chart.png)
 
-## Star chart as web app
+## Open the web app
 
 From the repository directory, start a local web server:
 
