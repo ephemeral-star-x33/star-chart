@@ -21,6 +21,8 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 For multiple-star systems, the A component is used for spectral classification and apparent magnitude when the catalog identifies one. The plotted position and distance remain the system values listed in the catalog.
 
+`data/exoplanets.json` contains confirmed planets from the NASA Exoplanet Archive composite-parameters CSV, matched to the star systems in this map. The selected-system details show each planet's host star and available discovery and orbital measurements. To rebuild this file from a downloaded archive CSV, run `node scripts/build-exoplanet-data.js <path-to-PSCompPars.csv>`.
+
 The app converts the catalog coordinates to Cartesian light-year coordinates using **x = d cos(δ) cos(α)**, **y = d cos(δ) sin(α)**, and **z = d sin(δ)**, where *d* is distance, *α* is right ascension, and *δ* is declination. Systems with multiple stars are represented by the single position listed for that system in the catalog; individual stellar orbits are not plotted.
 
 To regenerate the JSON from the PDFs, install `pdfplumber` and run `python scripts/build-star-data.py`.

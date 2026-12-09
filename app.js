@@ -34,6 +34,7 @@
   };
   const camera = { yaw: 0.5, pitch: 0.24, zoom: 1, panX: 0, panY: 0 };
   let systems = [];
+  let planetsBySystem = {};
   let filtered = [];
   let projected = [];
   let selected = null;
@@ -274,6 +275,7 @@
     document.querySelector("#detail-dec").textContent = decText(system.dec);
     document.querySelector("#detail-position").textContent = `x ${system.x.toFixed(2)}  ·  y ${system.y.toFixed(2)}  ·  z ${system.z.toFixed(2)} ly`;
     renderComponents(system);
+    renderPlanets(system);
     const coordinate = value => `${value < -0.005 ? "−" : ""}${Math.abs(value) < 0.005 ? "0.00" : Math.abs(value).toFixed(2)}`;
     document.querySelector("#scene-coordinate").textContent = `${system.name} · ${coordinate(system.x)}, ${coordinate(system.y)}, ${coordinate(system.z)} ly`;
     render();
@@ -328,6 +330,59 @@
     return `${value}${suffix}`;
   }
 
+  function renderPlanets(system) {
+    const panel = document.querySelector("#planet-panel");
+    const planetList = document.querySelector("#planet-list");
+    const planets = planetsBySystem[system.name] || [];
+    planetList.replaceChildren();
+    panel.hidden = planets.length === 0;
+    planets.forEach(planet => {
+      const item = document.createElement("article");
+      item.className = "planet-item";
+      const name = document.createElement("strong");
+      name.className = "planet-name";
+      name.textContent = planet.name;
+      const host = document.createElement("span");
+      host.className = "planet-host";
+      const credits = [planet.host ? `Orbits ${planet.host}` : "Host star not listed"];
+      if (planet.discoveryYear) credits.push(`Discovered ${planet.discoveryYear}`);
+      if (planet.discoveryMethod) credits.push(planet.discoveryMethod);
+      host.textContent = credits.join(" · ");
+      item.append(name, host);
+
+      const facts = [
+        ["Planet Mass", planet.massEarth, planet.massLimit, "M⊕"],
+        ["Planet Radius", planet.radiusEarth, planet.radiusLimit, "R⊕"],
+        ["Orbital Period", planet.orbitalPeriodDays, 0, "days"],
+        ["Orbital Distance", planet.semiMajorAxisAu, 0, "AU"],
+        ["Equilibrium Temperature", planet.equilibriumTemperatureK, 0, "K"],
+      ].filter(([, value]) => Number.isFinite(value));
+      if (facts.length) {
+        const factGrid = document.createElement("div");
+        factGrid.className = "planet-facts";
+        facts.forEach(([label, value, limit, unit]) => {
+          const fact = document.createElement("div");
+          fact.className = "planet-fact";
+          const factLabel = document.createElement("span");
+          factLabel.textContent = label;
+          const factValue = document.createElement("strong");
+          const limitMark = limit === 1 ? "≤ " : limit === -1 ? "≥ " : "";
+          const number = new Intl.NumberFormat(undefined, { maximumSignificantDigits: 3 }).format(value);
+          if (unit === "K") {
+            const celsius = new Intl.NumberFormat(undefined, { maximumFractionDigits: 0 }).format(value - 273.15);
+            factValue.textContent = `${number} K (${celsius} °C)`;
+          } else {
+            factValue.textContent = `${limitMark}${number} ${unit}`;
+          }
+          fact.append(factLabel, factValue);
+          factGrid.append(fact);
+        });
+        item.append(factGrid);
+      }
+      planetList.append(item);
+    });
+  }
+
   function updateList() {
     const query = search.value.trim().toLocaleLowerCase();
     const limit = Number(range.value);
@@ -343,7 +398,11 @@
       const dot = document.createElement("i"); dot.className = "item-dot"; dot.style.background = colors[typeFor(system)];
       const copy = document.createElement("span"); copy.className = "item-copy";
       const name = document.createElement("span"); name.className = "item-name"; name.textContent = system.name;
-      const type = document.createElement("span"); type.className = "item-type"; type.textContent = `${system.spectral || "Star"} · ${fullConstellation(system.constellation)}`;
+      const starCount = Math.max(1, (system.components || []).length);
+      const planetCount = (planetsBySystem[system.name] || []).length;
+      const countLabels = [`${starCount} star${starCount === 1 ? "" : "s"}`];
+      if (planetCount > 0) countLabels.push(`${planetCount} planet${planetCount === 1 ? "" : "s"}`);
+      const type = document.createElement("span"); type.className = "item-type"; type.textContent = `${system.spectral || "Star"} · ${fullConstellation(system.constellation)} · ${countLabels.join(" · ")}`;
       const distance = document.createElement("span"); distance.className = "item-distance"; distance.textContent = `${system.distance.toFixed(1)} ly`;
       copy.append(name, type); button.append(dot, copy, distance);
       button.addEventListener("click", () => select(system));
@@ -438,10 +497,12 @@
     if (event.key === "Escape" && document.activeElement === search) { search.value = ""; search.blur(); updateList(); }
   });
 
-  fetch("data/star-systems.json")
-    .then(response => { if (!response.ok) throw new Error(`Catalog request failed (${response.status})`); return response.json(); })
-    .then(data => {
+  Promise.all(["data/star-systems.json", "data/exoplanets.json"].map(file =>
+    fetch(file).then(response => { if (!response.ok) throw new Error(`${file} request failed (${response.status})`); return response.json(); })
+  ))
+    .then(([data, exoplanetData]) => {
       systems = data.map(system => ({ ...system, type: typeFor(system) }));
+      planetsBySystem = exoplanetData.planetsBySystem || {};
       chooseAnchorLabels();
       loading.remove();
       resize();

@@ -1,0 +1,1285 @@
+{
+  "source": "NASA Exoplanet Archive, PSCompPars composite-parameters CSV",
+  "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/",
+  "generatedFrom": "PSCompPars_2026.12.07_13.33.02.csv",
+  "planetsBySystem": {
+    "61 Virginis": [
+      {
+        "name": "61 Virginis b",
+        "host": "61 Virginis",
+        "archiveName": "61 Vir b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2009,
+        "orbitalPeriodDays": 4.215,
+        "semiMajorAxisAu": 0.050201,
+        "radiusEarth": 2.11,
+        "radiusLimit": 0,
+        "massEarth": 5.1,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 1177.85
+      },
+      {
+        "name": "61 Virginis c",
+        "host": "61 Virginis",
+        "archiveName": "61 Vir c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2009,
+        "orbitalPeriodDays": 38.021,
+        "semiMajorAxisAu": 0.2175,
+        "radiusEarth": 4.46,
+        "radiusLimit": 0,
+        "massEarth": 18.2,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 565.87
+      },
+      {
+        "name": "61 Virginis d",
+        "host": "61 Virginis",
+        "archiveName": "61 Vir d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2009,
+        "orbitalPeriodDays": 123.01,
+        "semiMajorAxisAu": 0.476,
+        "radiusEarth": 5.11,
+        "radiusLimit": 0,
+        "massEarth": 22.9,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 382.51
+      }
+    ],
+    "Barnard's Star (BD+04°3561a)": [
+      {
+        "name": "Barnard's Star b",
+        "host": "Barnard's Star",
+        "archiveName": "Barnard b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2024,
+        "orbitalPeriodDays": 3.1542,
+        "semiMajorAxisAu": 0.0229,
+        "radiusEarth": 0.72,
+        "radiusLimit": 0,
+        "massEarth": 0.299,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 438
+      },
+      {
+        "name": "Barnard's Star c",
+        "host": "Barnard's Star",
+        "archiveName": "Barnard c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 4.1244,
+        "semiMajorAxisAu": 0.0274,
+        "radiusEarth": 0.743,
+        "radiusLimit": 0,
+        "massEarth": 0.335,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 400
+      },
+      {
+        "name": "Barnard's Star d",
+        "host": "Barnard's Star",
+        "archiveName": "Barnard d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 2.3402,
+        "semiMajorAxisAu": 0.0188,
+        "radiusEarth": 0.694,
+        "radiusLimit": 0,
+        "massEarth": 0.263,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 483
+      },
+      {
+        "name": "Barnard's Star e",
+        "host": "Barnard's Star",
+        "archiveName": "Barnard e",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 6.7392,
+        "semiMajorAxisAu": 0.0381,
+        "radiusEarth": 0.637,
+        "radiusLimit": 0,
+        "massEarth": 0.193,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 340
+      }
+    ],
+    "CD Ceti (GJ 1057)": [
+      {
+        "name": "CD Ceti b",
+        "host": "CD Ceti",
+        "archiveName": "CD Cet b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 2.2907,
+        "semiMajorAxisAu": 0.0185,
+        "radiusEarth": 1.82,
+        "radiusLimit": 0,
+        "massEarth": 3.95,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 464
+      }
+    ],
+    "GJ 1002": [
+      {
+        "name": "GJ 1002 b",
+        "host": "GJ 1002",
+        "archiveName": "GJ 1002 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2022,
+        "orbitalPeriodDays": 10.3465,
+        "semiMajorAxisAu": 0.0457,
+        "radiusEarth": 1.03,
+        "radiusLimit": 0,
+        "massEarth": 1.08,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 230.9
+      },
+      {
+        "name": "GJ 1002 c",
+        "host": "GJ 1002",
+        "archiveName": "GJ 1002 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2022,
+        "orbitalPeriodDays": 21.202,
+        "semiMajorAxisAu": 0.0738,
+        "radiusEarth": 1.1,
+        "radiusLimit": 0,
+        "massEarth": 1.36,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 181.7
+      }
+    ],
+    "GJ 1061 (LHS 1565)": [
+      {
+        "name": "GJ 1061 b",
+        "host": "GJ 1061",
+        "archiveName": "GJ 1061 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 3.2073,
+        "semiMajorAxisAu": 0.021,
+        "radiusEarth": 1.04,
+        "radiusLimit": 0,
+        "massEarth": 1.11,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 388.11
+      },
+      {
+        "name": "GJ 1061 c",
+        "host": "GJ 1061",
+        "archiveName": "GJ 1061 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 6.6821,
+        "semiMajorAxisAu": 0.0342,
+        "radiusEarth": 1.19,
+        "radiusLimit": 0,
+        "massEarth": 1.81,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 304.12
+      },
+      {
+        "name": "GJ 1061 d",
+        "host": "GJ 1061",
+        "archiveName": "GJ 1061 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 13.066,
+        "semiMajorAxisAu": 0.054,
+        "radiusEarth": 1.16,
+        "radiusLimit": 0,
+        "massEarth": 1.67,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 242.03
+      }
+    ],
+    "GJ 1151 (G 122-49)": [
+      {
+        "name": "GJ 1151 c",
+        "host": "GJ 1151",
+        "archiveName": "GJ 1151 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2023,
+        "orbitalPeriodDays": 389.7,
+        "semiMajorAxisAu": 0.5714,
+        "radiusEarth": 3.25,
+        "radiusLimit": 0,
+        "massEarth": 10.62,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 88.3
+      }
+    ],
+    "GJ 1289 (G 130-4)": [
+      {
+        "name": "GJ 1289 b",
+        "host": "GJ 1289",
+        "archiveName": "GJ 1289 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2024,
+        "orbitalPeriodDays": 111.74,
+        "semiMajorAxisAu": 0.27,
+        "radiusEarth": 2.38,
+        "radiusLimit": 0,
+        "massEarth": 6.27,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 150
+      }
+    ],
+    "Groombridge 34 (Gliese 15)": [
+      {
+        "name": "Groombridge 34 A c",
+        "host": "Groombridge 34 A",
+        "archiveName": "GJ 15 A c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2018,
+        "orbitalPeriodDays": 7600,
+        "semiMajorAxisAu": 5.4,
+        "radiusEarth": 6.67,
+        "radiusLimit": 0,
+        "massEarth": 36,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 46.14
+      }
+    ],
+    "Gliese 251 (Wolf 294, HD 265866)": [
+      {
+        "name": "Gliese 251 b",
+        "host": "Gliese 251",
+        "archiveName": "GJ 251 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 14.237,
+        "semiMajorAxisAu": 0.0808,
+        "radiusEarth": 1.79,
+        "radiusLimit": 0,
+        "massEarth": 3.85,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 336
+      },
+      {
+        "name": "Gliese 251 c",
+        "host": "Gliese 251",
+        "archiveName": "GJ 251 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 53.647,
+        "semiMajorAxisAu": 0.196,
+        "radiusEarth": 1.8,
+        "radiusLimit": 0,
+        "massEarth": 3.88,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 216
+      }
+    ],
+    "GJ 3323 (LHS 1723, LP 656-38)": [
+      {
+        "name": "GJ 3323 b",
+        "host": "GJ 3323",
+        "archiveName": "GJ 3323 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 5.3636,
+        "semiMajorAxisAu": 0.03282,
+        "radiusEarth": 1.23,
+        "radiusLimit": 0,
+        "massEarth": 2.02,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 290.06
+      },
+      {
+        "name": "GJ 3323 c",
+        "host": "GJ 3323",
+        "archiveName": "GJ 3323 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 40.54,
+        "semiMajorAxisAu": 0.1264,
+        "radiusEarth": 1.32,
+        "radiusLimit": 0,
+        "massEarth": 2.31,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 147.8
+      }
+    ],
+    "G 192-13 (GJ 3378)": [
+      {
+        "name": "G 192-13 b",
+        "host": "G 192-13",
+        "archiveName": "GJ 3378 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 21.45,
+        "semiMajorAxisAu": 0.09673,
+        "radiusEarth": 1.32,
+        "radiusLimit": 0,
+        "massEarth": 2.3,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 272
+      }
+    ],
+    "ADS 7251 (HD 79210, Gliese 338, MCC 541)": [
+      {
+        "name": "ADS 7251 B b",
+        "host": "ADS 7251 B",
+        "archiveName": "GJ 338 B b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 24.422,
+        "semiMajorAxisAu": 0.142,
+        "radiusEarth": 3.25,
+        "radiusLimit": 0,
+        "massEarth": 10.6,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 391
+      }
+    ],
+    "Gliese 393 (BD+01 2447)": [
+      {
+        "name": "Gliese 393 b",
+        "host": "Gliese 393",
+        "archiveName": "GJ 393 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2021,
+        "orbitalPeriodDays": 7.02679,
+        "semiMajorAxisAu": 0.05402,
+        "radiusEarth": 1.17,
+        "radiusLimit": 0,
+        "massEarth": 1.71,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 485
+      }
+    ],
+    "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735)": [
+      {
+        "name": "Lalande 21185 b",
+        "host": "Lalande 21185",
+        "archiveName": "GJ 411 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2019,
+        "orbitalPeriodDays": 12.9394,
+        "semiMajorAxisAu": 0.07879,
+        "radiusEarth": 1.45,
+        "radiusLimit": 0,
+        "massEarth": 2.69,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 349.83
+      },
+      {
+        "name": "Lalande 21185 c",
+        "host": "Lalande 21185",
+        "archiveName": "HD 95735 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2021,
+        "orbitalPeriodDays": 2946,
+        "semiMajorAxisAu": 2.94,
+        "radiusEarth": 3.76,
+        "radiusLimit": 0,
+        "massEarth": 13.6,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 63.49
+      }
+    ],
+    "GJ 4274 (L 788-34)": [
+      {
+        "name": "GJ 4274 b",
+        "host": "GJ 4274",
+        "archiveName": "GJ 4274 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 1.6339,
+        "semiMajorAxisAu": 0.0153,
+        "radiusEarth": 1.53,
+        "radiusLimit": 0,
+        "massEarth": 2.97,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 548.53
+      },
+      {
+        "name": "GJ 4274 c",
+        "host": "GJ 4274",
+        "archiveName": "GJ 4274 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 69.57,
+        "semiMajorAxisAu": 0.186,
+        "radiusEarth": 2.83,
+        "radiusLimit": 0,
+        "massEarth": 8.39,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 157.32
+      }
+    ],
+    "Gliese 433": [
+      {
+        "name": "Gliese 433 b",
+        "host": "Gliese 433",
+        "archiveName": "GJ 433 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2013,
+        "orbitalPeriodDays": 7.3705,
+        "semiMajorAxisAu": 0.062,
+        "radiusEarth": 2.33,
+        "radiusLimit": 0,
+        "massEarth": 6.043,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 473.94
+      },
+      {
+        "name": "Gliese 433 c",
+        "host": "Gliese 433",
+        "archiveName": "GJ 433 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2014,
+        "orbitalPeriodDays": 5094.105,
+        "semiMajorAxisAu": 4.819,
+        "radiusEarth": 6.27,
+        "radiusLimit": 0,
+        "massEarth": 32.422,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 53.76
+      },
+      {
+        "name": "Gliese 433 d",
+        "host": "Gliese 433",
+        "archiveName": "GJ 433 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 36.059,
+        "semiMajorAxisAu": 0.178,
+        "radiusEarth": 2.14,
+        "radiusLimit": 0,
+        "massEarth": 5.223,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 279.71
+      }
+    ],
+    "Gliese 486 (Wolf 437/Gar)": [
+      {
+        "name": "Gliese 486 b",
+        "host": "Gliese 486",
+        "archiveName": "GJ 486 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2021,
+        "orbitalPeriodDays": 1.46712127,
+        "semiMajorAxisAu": 0.01714,
+        "radiusEarth": 1.289,
+        "radiusLimit": 0,
+        "massEarth": 2.77,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 696.3
+      }
+    ],
+    "Gliese 514 (BD+11 2576)": [
+      {
+        "name": "Gliese 514 b",
+        "host": "Gliese 514",
+        "archiveName": "GJ 514 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2022,
+        "orbitalPeriodDays": 140.43,
+        "semiMajorAxisAu": 0.422,
+        "radiusEarth": 2.13,
+        "radiusLimit": 0,
+        "massEarth": 5.2,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 202
+      }
+    ],
+    "Gliese 581 (Wolf 562, HO Librae)": [
+      {
+        "name": "Gliese 581 b",
+        "host": "Gliese 581",
+        "archiveName": "GJ 581 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2005,
+        "orbitalPeriodDays": 5.3686,
+        "semiMajorAxisAu": 0.0399,
+        "radiusEarth": 4.79,
+        "radiusLimit": 0,
+        "massEarth": 20.5,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 464.32
+      },
+      {
+        "name": "Gliese 581 c",
+        "host": "Gliese 581",
+        "archiveName": "GJ 581 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2007,
+        "orbitalPeriodDays": 12.9211,
+        "semiMajorAxisAu": 0.0718,
+        "radiusEarth": 2.5,
+        "radiusLimit": 0,
+        "massEarth": 6.81,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 346.13
+      },
+      {
+        "name": "Gliese 581 e",
+        "host": "Gliese 581",
+        "archiveName": "GJ 581 e",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2009,
+        "orbitalPeriodDays": 3.1481,
+        "semiMajorAxisAu": 0.02799,
+        "radiusEarth": 1.38,
+        "radiusLimit": 0,
+        "massEarth": 2.48,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 554.37
+      }
+    ],
+    "Gliese 625 (AC 54 1646-56, G 202- 48)": [
+      {
+        "name": "Gliese 625 b",
+        "host": "Gliese 625",
+        "archiveName": "GJ 625 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 14.628,
+        "semiMajorAxisAu": 0.078361,
+        "radiusEarth": 1.49,
+        "radiusLimit": 0,
+        "massEarth": 2.82,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 335.59
+      }
+    ],
+    "Gliese 667 (142 G. Scorpii)": [
+      {
+        "name": "Gliese 667 C b",
+        "host": "Gliese 667 C",
+        "archiveName": "GJ 667 C b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2012,
+        "orbitalPeriodDays": 7.203,
+        "semiMajorAxisAu": 0.050431,
+        "radiusEarth": 2.25,
+        "radiusLimit": 0,
+        "massEarth": 5.68,
+        "massLimit": 0,
+        "equilibriumTemperatureK": null
+      },
+      {
+        "name": "Gliese 667 C c",
+        "host": "Gliese 667 C",
+        "archiveName": "GJ 667 C c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2013,
+        "orbitalPeriodDays": 28.14,
+        "semiMajorAxisAu": 0.125,
+        "radiusEarth": 1.77,
+        "radiusLimit": 0,
+        "massEarth": 3.8,
+        "massLimit": 0,
+        "equilibriumTemperatureK": null
+      }
+    ],
+    "Gliese 674 (LHS 449)": [
+      {
+        "name": "Gliese 674 b",
+        "host": "Gliese 674",
+        "archiveName": "GJ 674 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2007,
+        "orbitalPeriodDays": 4.6938,
+        "semiMajorAxisAu": 0.039,
+        "radiusEarth": 3.33,
+        "radiusLimit": 0,
+        "massEarth": 11.09,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 530.8
+      }
+    ],
+    "Gliese 682 (CD-44 11909)": [
+      {
+        "name": "Gliese 682 b",
+        "host": "Gliese 682",
+        "archiveName": "GJ 682 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2014,
+        "orbitalPeriodDays": 17.478,
+        "semiMajorAxisAu": 0.08,
+        "radiusEarth": 1.93,
+        "radiusLimit": 0,
+        "massEarth": 4.4,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 281.93
+      },
+      {
+        "name": "Gliese 682 c",
+        "host": "Gliese 682",
+        "archiveName": "GJ 682 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2014,
+        "orbitalPeriodDays": 57.32,
+        "semiMajorAxisAu": 0.176,
+        "radiusEarth": 2.89,
+        "radiusLimit": 0,
+        "massEarth": 8.7,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 190.08
+      }
+    ],
+    "Gliese 687 (LHS 450, BD+68°946)": [
+      {
+        "name": "Gliese 687 b",
+        "host": "Gliese 687",
+        "archiveName": "GJ 687 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2014,
+        "orbitalPeriodDays": 38.142,
+        "semiMajorAxisAu": 0.163,
+        "radiusEarth": 4.32,
+        "radiusLimit": 0,
+        "massEarth": 17.2,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 263.65
+      },
+      {
+        "name": "Gliese 687 c",
+        "host": "Gliese 687",
+        "archiveName": "GJ 687 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 727.562,
+        "semiMajorAxisAu": 1.165,
+        "radiusEarth": 4.14,
+        "radiusLimit": 0,
+        "massEarth": 16,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 98.62
+      }
+    ],
+    "Gliese 832": [
+      {
+        "name": "Gliese 832 b",
+        "host": "Gliese 832",
+        "archiveName": "GJ 832 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2008,
+        "orbitalPeriodDays": 3853,
+        "semiMajorAxisAu": 3.7,
+        "radiusEarth": 13.8,
+        "radiusLimit": 0,
+        "massEarth": 314.65012293,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 57.84
+      }
+    ],
+    "Gliese 849": [
+      {
+        "name": "Gliese 849 b",
+        "host": "Gliese 849",
+        "archiveName": "GJ 849 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2006,
+        "orbitalPeriodDays": 1925.31,
+        "semiMajorAxisAu": 2.32,
+        "radiusEarth": 13.9,
+        "radiusLimit": 0,
+        "massEarth": 283.82076745,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 73.63
+      },
+      {
+        "name": "Gliese 849 c",
+        "host": "Gliese 849",
+        "archiveName": "GJ 849 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2014,
+        "orbitalPeriodDays": 5990,
+        "semiMajorAxisAu": 4.95,
+        "radiusEarth": 13.8,
+        "radiusLimit": 0,
+        "massEarth": 314.65012293,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 50.41
+      }
+    ],
+    "Gliese 876 (Ross 780)": [
+      {
+        "name": "Gliese 876 b",
+        "host": "Gliese 876",
+        "archiveName": "GJ 876 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 1998,
+        "orbitalPeriodDays": 61.1166,
+        "semiMajorAxisAu": 0.208317,
+        "radiusEarth": 13.3,
+        "radiusLimit": 0,
+        "massEarth": 723.2235,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 190.6
+      },
+      {
+        "name": "Gliese 876 c",
+        "host": "Gliese 876",
+        "archiveName": "GJ 876 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2000,
+        "orbitalPeriodDays": 30.0881,
+        "semiMajorAxisAu": 0.12959,
+        "radiusEarth": 14,
+        "radiusLimit": 0,
+        "massEarth": 226.9846,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 241.66
+      },
+      {
+        "name": "Gliese 876 d",
+        "host": "Gliese 876",
+        "archiveName": "GJ 876 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2005,
+        "orbitalPeriodDays": 1.93778,
+        "semiMajorAxisAu": 0.02080665,
+        "radiusEarth": 2.51,
+        "radiusLimit": 0,
+        "massEarth": 6.83,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 603.09
+      },
+      {
+        "name": "Gliese 876 e",
+        "host": "Gliese 876",
+        "archiveName": "GJ 876 e",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2010,
+        "orbitalPeriodDays": 124.26,
+        "semiMajorAxisAu": 0.3343,
+        "radiusEarth": 3.92,
+        "radiusLimit": 0,
+        "massEarth": 14.6,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 150.46
+      }
+    ],
+    "Gliese 887 (Lacaille 9352)": [
+      {
+        "name": "Gliese 887 b",
+        "host": "Gliese 887",
+        "archiveName": "GJ 887 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 9.2619,
+        "semiMajorAxisAu": 0.0683,
+        "radiusEarth": 1.8,
+        "radiusLimit": 0,
+        "massEarth": 3.9,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 426
+      },
+      {
+        "name": "Gliese 887 c",
+        "host": "Gliese 887",
+        "archiveName": "GJ 887 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2020,
+        "orbitalPeriodDays": 21.784,
+        "semiMajorAxisAu": 0.121,
+        "radiusEarth": 2.43,
+        "radiusLimit": 0,
+        "massEarth": 6.5,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 320
+      },
+      {
+        "name": "Gliese 887 d",
+        "host": "Gliese 887",
+        "archiveName": "GJ 887 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 50.77,
+        "semiMajorAxisAu": 0.212,
+        "radiusEarth": 2.34,
+        "radiusLimit": 0,
+        "massEarth": 6.1,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 241
+      },
+      {
+        "name": "Gliese 887 e",
+        "host": "Gliese 887",
+        "archiveName": "GJ 887 e",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 4.4249,
+        "semiMajorAxisAu": 0.0417,
+        "radiusEarth": 1.12,
+        "radiusLimit": 0,
+        "massEarth": 1.46,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 544
+      }
+    ],
+    "EQ Pegasi (Gliese 896, BD+19 5116)": [
+      {
+        "name": "EQ Pegasi A b",
+        "host": "EQ Pegasi A",
+        "archiveName": "GJ 896 A b",
+        "discoveryMethod": "Astrometry",
+        "discoveryYear": 2022,
+        "orbitalPeriodDays": 284.39,
+        "semiMajorAxisAu": 0.63965,
+        "radiusEarth": 13.3,
+        "radiusLimit": 0,
+        "massEarth": 718.29219982,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 126.7
+      }
+    ],
+    "Gliese 686": [
+      {
+        "name": "Gliese 686 b",
+        "host": "Gliese 686",
+        "archiveName": "Gl 686 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2018,
+        "orbitalPeriodDays": 15.53,
+        "semiMajorAxisAu": 0.091,
+        "radiusEarth": 2.46,
+        "radiusLimit": 0,
+        "massEarth": 6.624,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 379
+      }
+    ],
+    "Struve 2398 (Gliese 725, BD+59°1915)": [
+      {
+        "name": "Struve 2398 A b",
+        "host": "Struve 2398 A",
+        "archiveName": "Gl 725 A b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 11.2201,
+        "semiMajorAxisAu": 0.068,
+        "radiusEarth": 1.48,
+        "radiusLimit": 0,
+        "massEarth": 2.78,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 376.1
+      },
+      {
+        "name": "Struve 2398 B c",
+        "host": "Struve 2398 B",
+        "archiveName": "Gl 725 B c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2026,
+        "orbitalPeriodDays": 37.9,
+        "semiMajorAxisAu": 0.139,
+        "radiusEarth": 1.66,
+        "radiusLimit": 0,
+        "massEarth": 3.4,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 215
+      }
+    ],
+    "Gliese 752 (Wolf 1055, HD 180617)": [
+      {
+        "name": "Gliese 752 b",
+        "host": "Gliese 752",
+        "archiveName": "HD 180617 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2018,
+        "orbitalPeriodDays": 105.911,
+        "semiMajorAxisAu": 0.343,
+        "radiusEarth": 3.53,
+        "radiusLimit": 0,
+        "massEarth": 12.214,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 201.8
+      }
+    ],
+    "HD 192310 (5 G. Capricorni, HR 7722, Gliese 785)": [
+      {
+        "name": "HD 192310 b",
+        "host": "HD 192310",
+        "archiveName": "HD 192310 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2011,
+        "orbitalPeriodDays": 74.72,
+        "semiMajorAxisAu": 0.32,
+        "radiusEarth": 4.27,
+        "radiusLimit": 0,
+        "massEarth": 16.9,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 355
+      },
+      {
+        "name": "HD 192310 c",
+        "host": "HD 192310",
+        "archiveName": "HD 192310 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2011,
+        "orbitalPeriodDays": 525.8,
+        "semiMajorAxisAu": 1.18,
+        "radiusEarth": 5.25,
+        "radiusLimit": 0,
+        "massEarth": 24,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 185
+      }
+    ],
+    "82 G. Eridani (e Eridani, Gliese 139, HD 20794)": [
+      {
+        "name": "82 G. Eridani b",
+        "host": "82 G. Eridani",
+        "archiveName": "HD 20794 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2011,
+        "orbitalPeriodDays": 18.314,
+        "semiMajorAxisAu": 0.1257,
+        "radiusEarth": 1.45,
+        "radiusLimit": 0,
+        "massEarth": 2.7,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 660
+      },
+      {
+        "name": "82 G. Eridani d",
+        "host": "82 G. Eridani",
+        "archiveName": "HD 20794 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2011,
+        "orbitalPeriodDays": 89.68,
+        "semiMajorAxisAu": 0.3625,
+        "radiusEarth": 2.04,
+        "radiusLimit": 0,
+        "massEarth": 4.8,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 388
+      },
+      {
+        "name": "82 G. Eridani f",
+        "host": "82 G. Eridani",
+        "archiveName": "HD 20794 f",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 647.6,
+        "semiMajorAxisAu": 1.3541,
+        "radiusEarth": 2.28,
+        "radiusLimit": 0,
+        "massEarth": 5.82,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 214.52
+      }
+    ],
+    "HD 219134 (HR 8832, Gliese 892)": [
+      {
+        "name": "HD 219134 b",
+        "host": "HD 219134",
+        "archiveName": "HD 219134 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 3.092926,
+        "semiMajorAxisAu": 0.03754,
+        "radiusEarth": 1.554,
+        "radiusLimit": 0,
+        "massEarth": 4.608,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 930.1
+      },
+      {
+        "name": "HD 219134 c",
+        "host": "HD 219134",
+        "archiveName": "HD 219134 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 6.76458,
+        "semiMajorAxisAu": 0.06322,
+        "radiusEarth": 1.465,
+        "radiusLimit": 0,
+        "massEarth": 4.244,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 715.9
+      },
+      {
+        "name": "HD 219134 d",
+        "host": "HD 219134",
+        "archiveName": "HD 219134 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 46.859,
+        "semiMajorAxisAu": 0.2294,
+        "radiusEarth": 1.554,
+        "radiusLimit": -1,
+        "massEarth": 16.17,
+        "massLimit": -1,
+        "equilibriumTemperatureK": 410.5
+      },
+      {
+        "name": "HD 219134 h",
+        "host": "HD 219134",
+        "archiveName": "HD 219134 h",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 2247,
+        "semiMajorAxisAu": 3.11,
+        "radiusEarth": 12.7,
+        "radiusLimit": 0,
+        "massEarth": 108.0622,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 117.88
+      }
+    ],
+    "LTT 1445 (BD-17 588)": [
+      {
+        "name": "LTT 1445 A b",
+        "host": "LTT 1445 A",
+        "archiveName": "LTT 1445 A b",
+        "discoveryMethod": "Transit",
+        "discoveryYear": 2019,
+        "orbitalPeriodDays": 5.3587635,
+        "semiMajorAxisAu": 0.0381,
+        "radiusEarth": 1.34,
+        "radiusLimit": 0,
+        "massEarth": 2.73,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 431
+      },
+      {
+        "name": "LTT 1445 A c",
+        "host": "LTT 1445 A",
+        "archiveName": "LTT 1445 A c",
+        "discoveryMethod": "Transit",
+        "discoveryYear": 2022,
+        "orbitalPeriodDays": 3.1239035,
+        "semiMajorAxisAu": 0.02661,
+        "radiusEarth": 1.147,
+        "radiusLimit": 0,
+        "massEarth": 1.54,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 508
+      }
+    ],
+    "Luhman 16 (WISE 1049−5319)": [
+      {
+        "name": "Luhman 16 A b",
+        "host": "Luhman 16 A",
+        "archiveName": "Luhman 16 b",
+        "discoveryMethod": "Imaging",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 9697,
+        "semiMajorAxisAu": 3.52,
+        "radiusEarth": 11.9,
+        "radiusLimit": 0,
+        "massEarth": 9344.1551658,
+        "massLimit": 0,
+        "equilibriumTemperatureK": null
+      }
+    ],
+    "Alpha Centauri": [
+      {
+        "name": "Proxima Centauri b",
+        "host": "Proxima Centauri",
+        "archiveName": "Proxima Cen b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2016,
+        "orbitalPeriodDays": 11.18465,
+        "semiMajorAxisAu": 0.04848,
+        "radiusEarth": 1.02,
+        "radiusLimit": 0,
+        "massEarth": 1.055,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 218
+      },
+      {
+        "name": "Proxima Centauri d",
+        "host": "Proxima Centauri",
+        "archiveName": "Proxima Cen d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2025,
+        "orbitalPeriodDays": 5.12338,
+        "semiMajorAxisAu": 0.02881,
+        "radiusEarth": 0.692,
+        "radiusLimit": 0,
+        "massEarth": 0.26,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 282
+      }
+    ],
+    "Ross 128 (FI Virginis)": [
+      {
+        "name": "Ross 128 b",
+        "host": "Ross 128",
+        "archiveName": "Ross 128 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 9.8658,
+        "semiMajorAxisAu": 0.0496,
+        "radiusEarth": 1.11,
+        "radiusLimit": 0,
+        "massEarth": 1.4,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 301
+      }
+    ],
+    "Teegarden's Star (SO025300.5+165258)": [
+      {
+        "name": "Teegarden's Star b",
+        "host": "Teegarden's Star",
+        "archiveName": "Teegarden's Star b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2019,
+        "orbitalPeriodDays": 4.90634,
+        "semiMajorAxisAu": 0.0259,
+        "radiusEarth": 1.05,
+        "radiusLimit": 0,
+        "massEarth": 1.16,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 277
+      },
+      {
+        "name": "Teegarden's Star c",
+        "host": "Teegarden's Star",
+        "archiveName": "Teegarden's Star c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2019,
+        "orbitalPeriodDays": 11.416,
+        "semiMajorAxisAu": 0.0455,
+        "radiusEarth": 1.02,
+        "radiusLimit": 0,
+        "massEarth": 1.05,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 209
+      },
+      {
+        "name": "Teegarden's Star d",
+        "host": "Teegarden's Star",
+        "archiveName": "Teegarden's Star d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2024,
+        "orbitalPeriodDays": 26.13,
+        "semiMajorAxisAu": 0.0791,
+        "radiusEarth": 0.954,
+        "radiusLimit": 0,
+        "massEarth": 0.82,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 159
+      }
+    ],
+    "Wolf 1061 (Gliese 628, BD−12°4523)": [
+      {
+        "name": "Wolf 1061 b",
+        "host": "Wolf 1061",
+        "archiveName": "Wolf 1061 b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 4.8869,
+        "semiMajorAxisAu": 0.0375,
+        "radiusEarth": 1.21,
+        "radiusLimit": 0,
+        "massEarth": 1.91,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 461.1
+      },
+      {
+        "name": "Wolf 1061 c",
+        "host": "Wolf 1061",
+        "archiveName": "Wolf 1061 c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 17.8719,
+        "semiMajorAxisAu": 0.089,
+        "radiusEarth": 1.66,
+        "radiusLimit": 0,
+        "massEarth": 3.41,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 299.3
+      },
+      {
+        "name": "Wolf 1061 d",
+        "host": "Wolf 1061",
+        "archiveName": "Wolf 1061 d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2015,
+        "orbitalPeriodDays": 217.21,
+        "semiMajorAxisAu": 0.47,
+        "radiusEarth": 2.69,
+        "radiusLimit": 0,
+        "massEarth": 7.7,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 130.24
+      }
+    ],
+    "YZ Ceti (LHS 138)": [
+      {
+        "name": "YZ Ceti b",
+        "host": "YZ Ceti",
+        "archiveName": "YZ Cet b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 2.02087,
+        "semiMajorAxisAu": 0.01634,
+        "radiusEarth": 0.913,
+        "radiusLimit": 0,
+        "massEarth": 0.7,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 471.2
+      },
+      {
+        "name": "YZ Ceti c",
+        "host": "YZ Ceti",
+        "archiveName": "YZ Cet c",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 3.05989,
+        "semiMajorAxisAu": 0.02156,
+        "radiusEarth": 1.05,
+        "radiusLimit": 0,
+        "massEarth": 1.14,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 410.3
+      },
+      {
+        "name": "YZ Ceti d",
+        "host": "YZ Ceti",
+        "archiveName": "YZ Cet d",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2017,
+        "orbitalPeriodDays": 4.65626,
+        "semiMajorAxisAu": 0.02851,
+        "radiusEarth": 1.03,
+        "radiusLimit": 0,
+        "massEarth": 1.09,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 356.7
+      }
+    ],
+    "Epsilon Eridani (Ran)": [
+      {
+        "name": "Epsilon Eridani b",
+        "host": "Epsilon Eridani",
+        "archiveName": "eps Eri b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2000,
+        "orbitalPeriodDays": 2680,
+        "semiMajorAxisAu": 3.53,
+        "radiusEarth": 13.8,
+        "radiusLimit": 0,
+        "massEarth": 317.828407,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 112.26
+      }
+    ],
+    "Epsilon Indi (CPD−57°10015)": [
+      {
+        "name": "Epsilon Indi A b",
+        "host": "Epsilon Indi A",
+        "archiveName": "eps Ind A b",
+        "discoveryMethod": "Radial Velocity",
+        "discoveryYear": 2019,
+        "orbitalPeriodDays": 25450,
+        "semiMajorAxisAu": 15.76,
+        "radiusEarth": 12.7,
+        "radiusLimit": 0,
+        "massEarth": 2065.8846455,
+        "massLimit": 0,
+        "equilibriumTemperatureK": 275
+      }
+    ]
+  }
+}
