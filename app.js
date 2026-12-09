@@ -273,10 +273,59 @@
     document.querySelector("#detail-ra").textContent = raText(system.ra);
     document.querySelector("#detail-dec").textContent = decText(system.dec);
     document.querySelector("#detail-position").textContent = `x ${system.x.toFixed(2)}  ·  y ${system.y.toFixed(2)}  ·  z ${system.z.toFixed(2)} ly`;
+    renderComponents(system);
     const coordinate = value => `${value < -0.005 ? "−" : ""}${Math.abs(value) < 0.005 ? "0.00" : Math.abs(value).toFixed(2)}`;
     document.querySelector("#scene-coordinate").textContent = `${system.name} · ${coordinate(system.x)}, ${coordinate(system.y)}, ${coordinate(system.z)} ly`;
     render();
     updateList();
+  }
+
+  function renderComponents(system) {
+    const panel = document.querySelector("#component-panel");
+    const componentList = document.querySelector("#component-list");
+    const components = (system.components || []).filter(component => !/^A/i.test(component.designation || ""));
+    componentList.replaceChildren();
+    panel.hidden = components.length === 0;
+    const systemType = components.length === 1
+      ? "BINARY STAR SYSTEM"
+      : components.length === 2
+        ? "TERTIARY STAR SYSTEM"
+        : `${ordinal(components.length + 1)} STAR SYSTEM`;
+    document.querySelector("#component-system-type").textContent = systemType;
+    components.forEach(component => {
+      const row = document.createElement("article");
+      row.className = "component-item";
+      const designation = document.createElement("span");
+      designation.className = "component-designation";
+      designation.textContent = component.designation;
+      const copy = document.createElement("div");
+      copy.className = "component-copy";
+      const name = document.createElement("strong");
+      name.className = "component-name";
+      const baseSystemName = system.name.replace(/\s*\([^)]*\)\s*$/, "");
+      const componentLabel = `${baseSystemName} ${component.designation}`;
+      name.textContent = component.name ? `${component.name} (${componentLabel})` : componentLabel;
+      const subtitle = document.createElement("span");
+      subtitle.className = "component-type";
+      const spectral = (component.spectral || "").trim();
+      if (!spectral) {
+        subtitle.textContent = "Spectral type uncertain";
+      } else {
+        const uncertain = spectral.includes("?");
+        const displaySpectral = uncertain ? `${spectral.replace(/\?/g, "")} (Uncertain)` : spectral;
+        const category = typeLabels[typeFor({ spectral })];
+        subtitle.textContent = `${category} · ${displaySpectral}`;
+      }
+      copy.append(name, subtitle);
+      row.append(designation, copy);
+      componentList.append(row);
+    });
+  }
+
+  function ordinal(value) {
+    const remainder100 = value % 100;
+    const suffix = remainder100 >= 11 && remainder100 <= 13 ? "TH" : ({ 1: "ST", 2: "ND", 3: "RD" }[value % 10] || "TH");
+    return `${value}${suffix}`;
   }
 
   function updateList() {

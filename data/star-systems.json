@@ -7,10 +7,31 @@
     "x": -1.54772,
     "y": -1.18457,
     "z": -3.77281,
-    "spectral": "M5.5Ve",
-    "magnitude": 11.09,
+    "spectral": "G2V",
+    "magnitude": 0.01,
     "constellation": "Cen*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "Rigil Kentaurus",
+        "spectral": "G2V",
+        "magnitude": 0.01
+      },
+      {
+        "designation": "B",
+        "name": "Toliman",
+        "spectral": "K1V",
+        "magnitude": 1.34
+      },
+      {
+        "designation": "C",
+        "name": "Proxima Centauri",
+        "spectral": "M5.5Ve",
+        "magnitude": 11.09
+      }
+    ]
   },
   {
     "name": "Barnard's Star (BD+04°3561a)",
@@ -36,7 +57,22 @@
     "spectral": "L8±1",
     "magnitude": 10.7,
     "constellation": "Vel*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "L8±1",
+        "magnitude": 10.7
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "T1±2",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "WISE 0855−0714&",
@@ -47,7 +83,7 @@
     "y": 5.3203,
     "z": -0.93705,
     "spectral": "Y4",
-    "magnitude": 25.0,
+    "magnitude": 25,
     "constellation": "Hya*",
     "source": "Nearest stars catalog"
   },
@@ -88,7 +124,22 @@
     "spectral": "A1V",
     "magnitude": 1.46,
     "constellation": "CMa*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "A1V",
+        "magnitude": 1.46
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "DA2",
+        "magnitude": 8.44
+      }
+    ]
   },
   {
     "name": "Gliese 65 (Luyten 726–8)",
@@ -101,7 +152,16 @@
     "spectral": "M5.5Ve",
     "magnitude": 12.54,
     "constellation": "Cet*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5Ve",
+        "magnitude": 12.54
+      }
+    ]
   },
   {
     "name": "Ross 154 (V1216 Sagittarii)",
@@ -179,7 +239,28 @@
     "spectral": "M5.0Ve",
     "magnitude": 13.33,
     "constellation": "Aqr*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.0Ve",
+        "magnitude": 13.33
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M?",
+        "magnitude": 13.27
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M?",
+        "magnitude": 14.03
+      }
+    ]
   },
   {
     "name": "61 Cygni",
@@ -192,7 +273,22 @@
     "spectral": "K5.0V",
     "magnitude": 5.21,
     "constellation": "Cyg*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K5.0V",
+        "magnitude": 5.21
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K7.0V",
+        "magnitude": 6.03
+      }
+    ]
   },
   {
     "name": "Procyon (Alpha Canis Minoris)",
@@ -205,7 +301,22 @@
     "spectral": "F5IV–V",
     "magnitude": 0.38,
     "constellation": "CMi*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "F5IV–V",
+        "magnitude": 0.38
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "DQZ",
+        "magnitude": 10.7
+      }
+    ]
   },
   {
     "name": "Struve 2398 (Gliese 725, BD+59°1915)",
@@ -218,7 +329,22 @@
     "spectral": "M3.0V",
     "magnitude": 8.9,
     "constellation": "Dra*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.0V",
+        "magnitude": 8.9
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 9.69
+      }
+    ]
   },
   {
     "name": "Groombridge 34 (Gliese 15)",
@@ -231,7 +357,22 @@
     "spectral": "M1.5V",
     "magnitude": 8.08,
     "constellation": "And",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M1.5V",
+        "magnitude": 8.08
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 11.06
+      }
+    ]
   },
   {
     "name": "DX Cancri (G 51-15)",
@@ -257,7 +398,28 @@
     "spectral": "K5Ve",
     "magnitude": 4.69,
     "constellation": "Ind*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K5Ve",
+        "magnitude": 4.69
+      },
+      {
+        "designation": "Ba",
+        "name": "",
+        "spectral": "T1.0V",
+        "magnitude": 12.3
+      },
+      {
+        "designation": "Bb",
+        "name": "",
+        "spectral": "T6.0V",
+        "magnitude": 13.2
+      }
+    ]
   },
   {
     "name": "Tau Ceti (BD−16°295)",
@@ -361,7 +523,22 @@
     "spectral": "M8.5V",
     "magnitude": 17.39,
     "constellation": "Pav*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M8.5V",
+        "magnitude": 17.39
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "T6",
+        "magnitude": 13.3
+      }
+    ]
   },
   {
     "name": "Kruger 60 (BD+56°2783)",
@@ -374,7 +551,22 @@
     "spectral": "M3.0V",
     "magnitude": 9.79,
     "constellation": "Cep*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.0V",
+        "magnitude": 9.79
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M4.0V",
+        "magnitude": 11.41
+      }
+    ]
   },
   {
     "name": "DENIS J1048−3956",
@@ -400,7 +592,22 @@
     "spectral": "M4.5V",
     "magnitude": 11.15,
     "constellation": "Mon*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": 11.15
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M5.5V",
+        "magnitude": 14.23
+      }
+    ]
   },
   {
     "name": "UGPS J0722-0540&",
@@ -478,7 +685,22 @@
     "spectral": "M5.5Ve",
     "magnitude": 13.18,
     "constellation": "Vir",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5Ve",
+        "magnitude": 13.18
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M7Ve",
+        "magnitude": 13.17
+      }
+    ]
   },
   {
     "name": "Gliese 687 (LHS 450, BD+68°946)",
@@ -543,7 +765,28 @@
     "spectral": "M5.5V",
     "magnitude": 13.46,
     "constellation": "Cyg",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5V",
+        "magnitude": 13.46
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M6.0V",
+        "magnitude": 14.01
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M5.5",
+        "magnitude": 16.75
+      }
+    ]
   },
   {
     "name": "WISE 1741+2553",
@@ -647,7 +890,22 @@
     "spectral": "M1.0V",
     "magnitude": 8.77,
     "constellation": "UMa",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M1.0V",
+        "magnitude": 8.77
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M5.5V",
+        "magnitude": 14.48
+      }
+    ]
   },
   {
     "name": "AD Leonis",
@@ -699,7 +957,28 @@
     "spectral": "K0.5 V",
     "magnitude": 4.43,
     "constellation": "Eri",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "Keid",
+        "spectral": "K0.5 V",
+        "magnitude": 4.43
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "DA4",
+        "magnitude": 9.52
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M4 V",
+        "magnitude": 11.24
+      }
+    ]
   },
   {
     "name": "EV Lacertae",
@@ -725,7 +1004,22 @@
     "spectral": "K0 V",
     "magnitude": 4.21,
     "constellation": "Oph",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K0 V",
+        "magnitude": 4.21
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K5 V",
+        "magnitude": 6.01
+      }
+    ]
   },
   {
     "name": "Altair (Alpha Aquilae)",
@@ -751,7 +1045,22 @@
     "spectral": "M5.5 V",
     "magnitude": 14.06,
     "constellation": "Cnc",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5 V",
+        "magnitude": 14.06
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M V",
+        "magnitude": 14.92
+      }
+    ]
   },
   {
     "name": "WISE J150649.97+702736.1",
@@ -829,7 +1138,22 @@
     "spectral": "T8 V",
     "magnitude": 15.61,
     "constellation": "Ant",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "T8 V",
+        "magnitude": 15.61
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "T8 V",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "GJ 3323 (LHS 1723, LP 656-38)",
@@ -881,7 +1205,22 @@
     "spectral": "M4 V",
     "magnitude": 11.04,
     "constellation": "Cam",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4 V",
+        "magnitude": 11.04
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "DC5",
+        "magnitude": 12.43
+      }
+    ]
   },
   {
     "name": "2MASS J11145133−2618235",
@@ -972,7 +1311,28 @@
     "spectral": "M1.5 V",
     "magnitude": 8.14,
     "constellation": "Lep*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M1.5 V",
+        "magnitude": 8.14
+      },
+      {
+        "designation": "Ba",
+        "name": "",
+        "spectral": "T7",
+        "magnitude": 14.01
+      },
+      {
+        "designation": "Bb",
+        "name": "",
+        "spectral": "T8",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Alsafi (Sigma Draconis)",
@@ -1024,7 +1384,34 @@
     "spectral": "K4 V",
     "magnitude": 5.64,
     "constellation": "Lib*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K4 V",
+        "magnitude": 5.64
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M1.5 V",
+        "magnitude": 8.3
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M",
+        "magnitude": 9.96
+      },
+      {
+        "designation": "D",
+        "name": "",
+        "spectral": "T7.5",
+        "magnitude": 15.32
+      }
+    ]
   },
   {
     "name": "Gliese 693 (Luyten 205–128)",
@@ -1076,7 +1463,22 @@
     "spectral": "M2.5 V",
     "magnitude": 9.1,
     "constellation": "Aql",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M2.5 V",
+        "magnitude": 9.1
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M8 V",
+        "magnitude": 17.45
+      }
+    ]
   },
   {
     "name": "Gliese 588 (CD-40 9712)",
@@ -1102,7 +1504,22 @@
     "spectral": "G0 V",
     "magnitude": 3.46,
     "constellation": "Cas*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "Achird",
+        "spectral": "G0 V",
+        "magnitude": 3.46
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K7 V",
+        "magnitude": 7.51
+      }
+    ]
   },
   {
     "name": "36 Ophiuchi (Gliese 663)",
@@ -1115,7 +1532,28 @@
     "spectral": "K1.5 V",
     "magnitude": 5.07,
     "constellation": "Oph",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "Guniibuu",
+        "spectral": "K1.5 V",
+        "magnitude": 5.07
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K1 V",
+        "magnitude": 5.08
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "K5 V",
+        "magnitude": 6.32
+      }
+    ]
   },
   {
     "name": "2MASS 0937+2931",
@@ -1154,7 +1592,22 @@
     "spectral": "M3.5 V",
     "magnitude": 11.6,
     "constellation": "Cet",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.5 V",
+        "magnitude": 11.6
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M V",
+        "magnitude": 14.02
+      }
+    ]
   },
   {
     "name": "HR 7703 (279 G. Sagittarii, HD 191408,",
@@ -1167,7 +1620,16 @@
     "spectral": "K2.5 V",
     "magnitude": 5.31,
     "constellation": "Sgr",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K2.5 V",
+        "magnitude": 5.31
+      }
+    ]
   },
   {
     "name": "82 G. Eridani (e Eridani, Gliese 139, HD 20794)",
@@ -1193,7 +1655,22 @@
     "spectral": "M4.5 V",
     "magnitude": 12.05,
     "constellation": "Aur*",
-    "source": "Nearest stars catalog"
+    "source": "Nearest stars catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5 V",
+        "magnitude": 12.05
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M V",
+        "magnitude": 12.45
+      }
+    ]
   },
   {
     "name": "Delta Pavonis",
@@ -1284,7 +1761,22 @@
     "spectral": "M3.5V",
     "magnitude": 10.35,
     "constellation": "Pegasus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 10.35
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": 12.4
+      }
+    ]
   },
   {
     "name": "Gliese 581 (Wolf 562, HO Librae)",
@@ -1323,7 +1815,22 @@
     "spectral": "M0V",
     "magnitude": 7.64,
     "constellation": "Ursa Major",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M0V",
+        "magnitude": 7.64
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K7V",
+        "magnitude": 7.7
+      }
+    ]
   },
   {
     "name": "LHS 2090 (LP 368-128)",
@@ -1349,7 +1856,22 @@
     "spectral": "M3 V",
     "magnitude": 9.93,
     "constellation": "Hercules",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3 V",
+        "magnitude": 9.93
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5 V",
+        "magnitude": 10.35
+      }
+    ]
   },
   {
     "name": "2MASS 1503+2525",
@@ -1427,7 +1949,28 @@
     "spectral": "M3 V",
     "magnitude": 9.74,
     "constellation": "Ophiuchus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "Gliese 644",
+        "spectral": "M3 V",
+        "magnitude": 9.74
+      },
+      {
+        "designation": "Ba",
+        "name": "Gliese 644",
+        "spectral": "M4 Ve",
+        "magnitude": 10.34
+      },
+      {
+        "designation": "Bb",
+        "name": "Gliese 644",
+        "spectral": "M4 Ve",
+        "magnitude": 10.84
+      }
+    ]
   },
   {
     "name": "GJ 1128 (L 100-115)",
@@ -1531,7 +2074,22 @@
     "spectral": "G8Ve",
     "magnitude": 4.7,
     "constellation": "Boötes",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "G8Ve",
+        "magnitude": 4.7
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K4Ve",
+        "magnitude": 6.97
+      }
+    ]
   },
   {
     "name": "Gliese 299 (Ross 619)",
@@ -1557,7 +2115,28 @@
     "spectral": "M3.5V",
     "magnitude": 10.92,
     "constellation": "Cancer",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 10.92
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 829 (Ross 775)",
@@ -1570,7 +2149,22 @@
     "spectral": "M3+M",
     "magnitude": 10.3,
     "constellation": "Pegasus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3+M",
+        "magnitude": 10.3
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Scholz's Star",
@@ -1583,7 +2177,22 @@
     "spectral": "M9.5",
     "magnitude": 18.3,
     "constellation": "Monoceros",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M9.5",
+        "magnitude": 18.3
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "T5.5",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "WISE 1928+2356",
@@ -1622,7 +2231,28 @@
     "spectral": "M3.0",
     "magnitude": 11.22,
     "constellation": "Eridanus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.0",
+        "magnitude": 11.22
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5",
+        "magnitude": 11.37
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 880 (HD 216899)",
@@ -1765,7 +2395,28 @@
     "spectral": "K3V",
     "magnitude": 5.82,
     "constellation": "Cetus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K3V",
+        "magnitude": 5.82
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": 11.66
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M6V",
+        "magnitude": 16.9
+      }
+    ]
   },
   {
     "name": "2MASS J08354256-0819237",
@@ -1804,7 +2455,28 @@
     "spectral": "K3V",
     "magnitude": 7.07,
     "constellation": "Scorpius",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K3V",
+        "magnitude": 7.07
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K5V",
+        "magnitude": 8.02
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M1.5V",
+        "magnitude": 11.03
+      }
+    ]
   },
   {
     "name": "WISE 0607+2429",
@@ -1895,7 +2567,22 @@
     "spectral": "M3.5V",
     "magnitude": 13.671,
     "constellation": "Hercules",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 13.671
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "D?",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Alpha Piscis Austrini",
@@ -1905,10 +2592,31 @@
     "x": 20.31646,
     "y": -5.78702,
     "z": -12.97843,
-    "spectral": "K5Vp",
-    "magnitude": 6.48,
+    "spectral": "A3V",
+    "magnitude": 1.16,
     "constellation": "Piscis Austrinus",
-    "source": "20–25 light-years catalog"
+    "source": "20–25 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "A3V",
+        "magnitude": 1.16
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K5Vp",
+        "magnitude": 6.48
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M4V",
+        "magnitude": 12.624
+      }
+    ]
   },
   {
     "name": "107 Piscium",
@@ -2012,7 +2720,22 @@
     "spectral": "G5VIp",
     "magnitude": 5.14,
     "constellation": "Cassiopeia",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "G5VIp",
+        "magnitude": 5.14
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M5V",
+        "magnitude": 11.45
+      }
+    ]
   },
   {
     "name": "Vega (Alpha Lyrae)",
@@ -2090,7 +2813,28 @@
     "spectral": "M5.5-6V",
     "magnitude": 15.35,
     "constellation": "Sculptor",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5-6V",
+        "magnitude": 15.35
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M8.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M9-9.5V",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "G 192-13 (GJ 3378)",
@@ -2168,7 +2912,22 @@
     "spectral": "M3.0Ve",
     "magnitude": null,
     "constellation": "Hercules",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.0Ve",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "WISE J0005+3737",
@@ -2194,7 +2953,22 @@
     "spectral": "M2.5V",
     "magnitude": 9.8,
     "constellation": "Tucana*",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M2.5V",
+        "magnitude": 9.8
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "2MASS 0729-3954",
@@ -2246,7 +3020,22 @@
     "spectral": "M4.5V",
     "magnitude": 12.66,
     "constellation": "Capricornus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": 12.66
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": 14.76
+      }
+    ]
   },
   {
     "name": "Gliese 257 (CD-44 3045)",
@@ -2259,7 +3048,22 @@
     "spectral": "M3.5V",
     "magnitude": 11.48,
     "constellation": "Puppis",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": 11.48
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3",
+        "magnitude": 11.29
+      }
+    ]
   },
   {
     "name": "GJ 1151 (G 122-49)",
@@ -2428,7 +3232,22 @@
     "spectral": "K2V",
     "magnitude": 5.82,
     "constellation": "Eridanus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K2V",
+        "magnitude": 5.82
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K2V",
+        "magnitude": 5.95
+      }
+    ]
   },
   {
     "name": "L 173-19",
@@ -2493,7 +3312,22 @@
     "spectral": "M3V",
     "magnitude": null,
     "constellation": "Lyra",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "2MASS 0348-6022",
@@ -2519,7 +3353,22 @@
     "spectral": "F7V",
     "magnitude": 3.68,
     "constellation": "Draco",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "F7V",
+        "magnitude": 3.68
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K0V",
+        "magnitude": 5.67
+      }
+    ]
   },
   {
     "name": "WD 2359-434 (LAWD 96, Gliese 915)",
@@ -2545,7 +3394,34 @@
     "spectral": "G5IV",
     "magnitude": 3.42,
     "constellation": "Hercules",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "Aa",
+    "components": [
+      {
+        "designation": "Aa",
+        "name": "",
+        "spectral": "G5IV",
+        "magnitude": 3.42
+      },
+      {
+        "designation": "Ab",
+        "name": "",
+        "spectral": "M4V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Wolf 489",
@@ -2597,7 +3473,22 @@
     "spectral": "K7V",
     "magnitude": null,
     "constellation": "Lepus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K7V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "SCR 1138-7721",
@@ -2623,7 +3514,22 @@
     "spectral": "M7.5",
     "magnitude": null,
     "constellation": "Norma",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M7.5",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "T8",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "2MASS J00345157+0523050",
@@ -2649,7 +3555,28 @@
     "spectral": "M4V",
     "magnitude": null,
     "constellation": "Cepheus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "Aa",
+    "components": [
+      {
+        "designation": "Aa",
+        "name": "",
+        "spectral": "M4V",
+        "magnitude": null
+      },
+      {
+        "designation": "Ab",
+        "name": "",
+        "spectral": "DAH",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "DAH",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Beta Canum Venaticorum (Chara)",
@@ -2688,7 +3615,22 @@
     "spectral": "M3V",
     "magnitude": null,
     "constellation": "Scorpius",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M3V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M5",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 318 (CD-32 5613, LAWD 28)",
@@ -2753,7 +3695,22 @@
     "spectral": "M4.5V",
     "magnitude": null,
     "constellation": "Canis Minor",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 877 (L 49-19)",
@@ -2818,7 +3775,22 @@
     "spectral": "L2",
     "magnitude": null,
     "constellation": "Orion",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "L2",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "L4",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "GJ 3517 (LP 666-9)",
@@ -2844,7 +3816,23 @@
     "spectral": "G0V",
     "magnitude": 4.39,
     "constellation": "Orion",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "G0V",
+        "magnitude": 4.39
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M?V",
+        "magnitude": null,
+        "spectralSource": "https://chview.nova.org/solcom/stars3/100-msp.htm"
+      }
+    ]
   },
   {
     "name": "AP Columbae",
@@ -2909,7 +3897,34 @@
     "spectral": "F8.5:V",
     "magnitude": 4.41,
     "constellation": "Ursa Major",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "Aa",
+    "components": [
+      {
+        "designation": "Aa",
+        "name": "",
+        "spectral": "F8.5:V",
+        "magnitude": 4.41
+      },
+      {
+        "designation": "Ab",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      },
+      {
+        "designation": "Ba",
+        "name": "",
+        "spectral": "G2V",
+        "magnitude": 4.87
+      },
+      {
+        "designation": "Bb",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 250 (HD 50281)",
@@ -2922,7 +3937,28 @@
     "spectral": "K3V",
     "magnitude": 6.58,
     "constellation": "Monoceros",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "K3V",
+        "magnitude": 6.58
+      },
+      {
+        "designation": "Ba",
+        "name": "",
+        "spectral": "M2.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "Bb",
+        "name": "",
+        "spectral": "",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 450 (MCC 135)",
@@ -2948,7 +3984,22 @@
     "spectral": "M4.5V",
     "magnitude": null,
     "constellation": "Canis Minor",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "MV",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "WISENF 1936+0408",
@@ -2974,7 +4025,28 @@
     "spectral": "G8V",
     "magnitude": 5.55,
     "constellation": "Ara",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "G8V",
+        "magnitude": 5.55
+      },
+      {
+        "designation": "Ba",
+        "name": "",
+        "spectral": "M0V",
+        "magnitude": null
+      },
+      {
+        "designation": "Bb",
+        "name": "",
+        "spectral": "",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "HD 192310 (5 G. Capricorni, HR 7722, Gliese 785)",
@@ -3013,7 +4085,22 @@
     "spectral": "M4.5V",
     "magnitude": null,
     "constellation": "Delphinus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M4.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Gliese 745",
@@ -3026,7 +4113,22 @@
     "spectral": "M2.0V",
     "magnitude": null,
     "constellation": "Sagitta*",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M2.0V",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M2V",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "IRAS 06355-7535 (LDS 169)",
@@ -3039,7 +4141,22 @@
     "spectral": "M2V",
     "magnitude": 10.484,
     "constellation": "Mensa*",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M2V",
+        "magnitude": 10.484
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3V",
+        "magnitude": 11.419
+      }
+    ]
   },
   {
     "name": "HR 1614 (284 G. Eridani, HD 32147, Gliese 183)",
@@ -3078,7 +4195,35 @@
     "spectral": "M0Vep",
     "magnitude": null,
     "constellation": "Aquarius",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M0Vep",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M3.5V",
+        "magnitude": null
+      },
+      {
+        "designation": "C",
+        "name": "",
+        "spectral": "M?Ve",
+        "magnitude": null,
+        "spectralSource": "https://chview.nova.org/solcom/stars3/100-msp.htm"
+      },
+      {
+        "designation": "D",
+        "name": "",
+        "spectral": "",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "Ross 695 (Gliese 465)",
@@ -3104,7 +4249,22 @@
     "spectral": "M6.0",
     "magnitude": null,
     "constellation": "Mensa",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M6.0",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "DENIS 0334-49 (LEHPM 3396)",
@@ -3143,7 +4303,22 @@
     "spectral": "F6V",
     "magnitude": 3.59,
     "constellation": "Lepus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "F6V",
+        "magnitude": 3.59
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "K2V",
+        "magnitude": 6.17
+      }
+    ]
   },
   {
     "name": "GJ 2066 (G 113-20)",
@@ -3169,7 +4344,22 @@
     "spectral": "M5.0Ve",
     "magnitude": null,
     "constellation": "Lynx",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.0Ve",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "SZ Ursae Majoris",
@@ -3221,7 +4411,28 @@
     "spectral": "M2V",
     "magnitude": 8.54,
     "constellation": "Canes Venatici",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "Aa",
+    "components": [
+      {
+        "designation": "Aa",
+        "name": "",
+        "spectral": "M2V",
+        "magnitude": 8.54
+      },
+      {
+        "designation": "Ab",
+        "name": "",
+        "spectral": "",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "",
+        "magnitude": null
+      }
+    ]
   },
   {
     "name": "GJ 3146 (LP 469-206)",
@@ -3286,7 +4497,23 @@
     "spectral": "M5.5e",
     "magnitude": null,
     "constellation": "Centaurus",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "M5.5e",
+        "magnitude": null
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "L1.0V",
+        "magnitude": null,
+        "spectralSource": "https://recons.org/hrd.2010.0.html"
+      }
+    ]
   },
   {
     "name": "Gliese 283 (L 745-46)",
@@ -3299,7 +4526,22 @@
     "spectral": "DAZ6",
     "magnitude": 13.061,
     "constellation": "Puppis",
-    "source": "25–30 light-years catalog"
+    "source": "25–30 light-years catalog",
+    "classificationComponent": "A",
+    "components": [
+      {
+        "designation": "A",
+        "name": "",
+        "spectral": "DAZ6",
+        "magnitude": 13.061
+      },
+      {
+        "designation": "B",
+        "name": "",
+        "spectral": "M6.5V",
+        "magnitude": 16.696
+      }
+    ]
   },
   {
     "name": "WISE 0713−2917",

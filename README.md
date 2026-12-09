@@ -17,7 +17,9 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 ## Catalog and coordinates
 
-`data/star-systems.json` contains the 260 plotted systems. The data was extracted from the included nearest-star and 20–25 / 25–30 light-year catalog PDFs. Each entry includes its catalog distance, J2000 right ascension and declination, spectral type, and constellation.
+`data/star-systems.json` contains the 260 plotted systems. The data was extracted from the included nearest-star and 20–25 / 25–30 light-year catalog PDFs. Each entry includes its catalog distance, J2000 right ascension and declination, spectral type, and constellation. Where the source lists components of a multiple-star system, those component names and spectral types are available in the selected system's details panel.
+
+For multiple-star systems, the A component is used for spectral classification and apparent magnitude when the catalog identifies one. The plotted position and distance remain the system values listed in the catalog.
 
 The app converts the catalog coordinates to Cartesian light-year coordinates using **x = d cos(δ) cos(α)**, **y = d cos(δ) sin(α)**, and **z = d sin(δ)**, where *d* is distance, *α* is right ascension, and *δ* is declination. Systems with multiple stars are represented by the single position listed for that system in the catalog; individual stellar orbits are not plotted.
 
