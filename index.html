@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="app.css?v=companion-orbits-1" />
+    <link rel="stylesheet" href="app.css?v=exoplanet-properties-2" />
   </head>
   <body>
     <div class="app-shell">
@@ -32,9 +32,7 @@
               </label>
               <div class="map-actions">
                 <label class="distance-control" for="distance-range"><span>RANGE</span><input id="distance-range" type="range" min="5" max="30" value="30" step="1" /><strong id="range-value">30 ly</strong></label>
-                <button class="icon-button" id="labels-toggle" type="button" aria-pressed="true" aria-label="Toggle star labels" title="Show the same navigation star labels at every zoom level">
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h9"></path></svg><span>Labels</span>
-                </button>
+                <label class="label-mode-control" for="label-mode"><span>LABELS</span><select id="label-mode" aria-label="Star label mode"><option value="brightest">Brightest stars · magnitude</option><option value="exoplanets">Systems with exoplanets · count</option></select></label>
                 <button class="icon-button reset-button" id="reset-view" type="button" title="Reset camera view">
                   <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.3 8a6.8 6.8 0 1 1 .1 4M3 3.8v4.5h4.5"></path></svg><span>Reset</span>
                 </button>
@@ -64,6 +62,10 @@
             <section class="selected-card" aria-live="polite">
               <div class="panel-kicker"><span>SELECTED SYSTEM</span><span class="selection-index" id="selection-index">—</span></div>
               <div class="selected-heading"><span class="selected-marker" id="selected-marker"></span><div><h2 id="selected-name">Select a star</h2><p id="selected-subtitle">Choose a point in the map</p></div></div>
+              <figure class="star-art" id="star-art" hidden>
+                <div class="star-art-stage"><img id="star-art-image" alt="" /><span class="star-art-companion" id="star-art-companion" aria-hidden="true" hidden></span></div>
+                <figcaption id="star-art-caption"></figcaption>
+              </figure>
               <div class="detail-grid">
                 <div><span>DISTANCE</span><strong id="detail-distance">—</strong></div>
                 <div><span>SPECTRAL TYPE</span><strong id="detail-spectral">—</strong></div>
@@ -80,6 +82,10 @@
               <div class="component-heading"><p class="panel-kicker" id="component-system-type">MULTIPLE STAR SYSTEM</p><h3>Known Companions</h3></div>
               <div class="component-list" id="component-list"></div>
             </section>
+            <section class="system-story" id="system-story" aria-live="polite" hidden>
+              <div class="component-heading"><p class="panel-kicker">ABOUT THE SYSTEM</p><h3 id="system-story-title"></h3></div>
+              <div class="system-story-copy" id="system-story-copy"></div>
+            </section>
             <section class="planet-panel" id="planet-panel" aria-live="polite" hidden>
               <div class="component-heading"><p class="panel-kicker">EXOPLANETS</p><h3>Known Planets</h3></div>
               <div class="planet-list" id="planet-list"></div>
@@ -95,6 +101,6 @@
 
       </main>
     </div>
-    <script src="app.js?v=companion-orbits-1" defer></script>
+    <script src="app.js?v=component-list-fix-1" defer></script>
   </body>
 </html>
