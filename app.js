@@ -274,12 +274,45 @@
     document.querySelector("#detail-ra").textContent = raText(system.ra);
     document.querySelector("#detail-dec").textContent = decText(system.dec);
     document.querySelector("#detail-position").textContent = `x ${system.x.toFixed(2)}  ·  y ${system.y.toFixed(2)}  ·  z ${system.z.toFixed(2)} ly`;
+    renderStellarProperties(system);
     renderComponents(system);
     renderPlanets(system);
     const coordinate = value => `${value < -0.005 ? "−" : ""}${Math.abs(value) < 0.005 ? "0.00" : Math.abs(value).toFixed(2)}`;
     document.querySelector("#scene-coordinate").textContent = `${system.name} · ${coordinate(system.x)}, ${coordinate(system.y)}, ${coordinate(system.z)} ly`;
     render();
     updateList();
+  }
+
+  function renderStellarProperties(system) {
+    const section = document.querySelector(".stellar-properties");
+    const grid = document.querySelector("#stellar-property-grid");
+    const properties = system.stellarProperties || {};
+    const estimated = new Set(properties.estimated || []);
+    const facts = [
+      ["Mass", properties.massSolar, "M☉", "massSolar"],
+      ["Apparent Magnitude", properties.apparentMagnitude, properties.apparentMagnitudeBand || "", "apparentMagnitude"],
+      ["Absolute Magnitude", properties.absoluteMagnitude, properties.absoluteMagnitudeBand || "", "absoluteMagnitude"],
+      ["Temperature", properties.temperatureK, "K", "temperatureK"],
+      ["Metallicity", properties.metallicityDex, "dex", "metallicityDex"],
+      ["Age", properties.ageGyr, "Gyr", "ageGyr"],
+    ];
+    const availableFacts = facts.filter(([, value]) => Number.isFinite(value));
+    grid.replaceChildren();
+    section.hidden = availableFacts.length === 0;
+    availableFacts.forEach(([label, value, unit, key]) => {
+      const cell = document.createElement("div");
+      cell.className = "stellar-property";
+      const title = document.createElement("span");
+      title.textContent = label;
+      const reading = document.createElement("strong");
+      if (Number.isFinite(value)) {
+        const number = new Intl.NumberFormat(undefined, { maximumSignificantDigits: 4 }).format(value);
+        reading.textContent = `${estimated.has(key) ? "≈ " : ""}${number}${unit ? ` ${unit}` : ""}`;
+        if (properties.sources?.[key]) reading.title = properties.sources[key];
+      }
+      cell.append(title, reading);
+      grid.append(cell);
+    });
   }
 
   function renderComponents(system) {
@@ -319,9 +352,46 @@
         subtitle.textContent = `${category} · ${displaySpectral}`;
       }
       copy.append(name, subtitle);
+      renderCompanionOrbit(copy, component.orbitalData);
       row.append(designation, copy);
       componentList.append(row);
     });
+  }
+
+  function renderCompanionOrbit(container, orbit) {
+    if (!orbit) return;
+    const facts = [
+      ["Orbital Period", orbit.period, orbit.periodUnit === "d" ? "d" : "yr"],
+      ["Semi-major Axis", orbit.semiMajorAxisAu, "AU"],
+      ["Eccentricity", orbit.eccentricity, ""],
+      ["Inclination", orbit.inclinationDeg, "°"],
+    ].filter(([, value]) => Number.isFinite(value));
+    if (!facts.length) return;
+
+    const panel = document.createElement("div");
+    panel.className = "component-orbit";
+    if (orbit.reference) {
+      const reference = document.createElement("span");
+      reference.className = "component-orbit-reference";
+      reference.textContent = `ORBIT · ${orbit.reference}`;
+      panel.append(reference);
+    }
+    const grid = document.createElement("div");
+    grid.className = "component-orbit-grid";
+    facts.forEach(([label, value, unit]) => {
+      const fact = document.createElement("div");
+      fact.className = "component-orbit-fact";
+      const title = document.createElement("span");
+      title.textContent = label;
+      const reading = document.createElement("strong");
+      const number = new Intl.NumberFormat(undefined, { maximumSignificantDigits: 4 }).format(value);
+      reading.textContent = `${orbit.approximate ? "≈ " : ""}${number}${unit ? ` ${unit}` : ""}`;
+      if (orbit.source) reading.title = orbit.source;
+      fact.append(title, reading);
+      grid.append(fact);
+    });
+    panel.append(grid);
+    container.append(panel);
   }
 
   function ordinal(value) {
@@ -497,7 +567,7 @@
     if (event.key === "Escape" && document.activeElement === search) { search.value = ""; search.blur(); updateList(); }
   });
 
-  Promise.all(["data/star-systems.json", "data/exoplanets.json"].map(file =>
+  Promise.all(["data/star-systems.json?v=companion-orbits-1", "data/exoplanets.json"].map(file =>
     fetch(file).then(response => { if (!response.ok) throw new Error(`${file} request failed (${response.status})`); return response.json(); })
   ))
     .then(([data, exoplanetData]) => {

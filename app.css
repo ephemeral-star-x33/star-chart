@@ -85,6 +85,12 @@ main { padding-top: 20px; }
 .component-copy { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .component-name { color: #d8e3f0; font-size: 11px; font-weight: 500; overflow-wrap: anywhere; }
 .component-type { color: #91a3ba; font: 9px var(--mono); line-height: 1.4; }
+.component-orbit { margin-top: 8px; padding: 7px; border-left: 2px solid rgba(103, 200, 220, .48); background: rgba(103, 200, 220, .055); }
+.component-orbit-reference { display: block; margin-bottom: 6px; color: #a7bfd0; font: 9px var(--mono); letter-spacing: .04em; }
+.component-orbit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 9px; }
+.component-orbit-fact { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.component-orbit-fact span { color: #a2b3c5; font: 9px var(--mono); }
+.component-orbit-fact strong { overflow: hidden; color: #e0eaf4; text-overflow: ellipsis; white-space: nowrap; font: 10px var(--mono); }
 .planet-item { padding: 9px 18px; border-top: 1px solid rgba(144, 168, 202, .07); }
 .planet-name { display: block; color: #d8e3f0; font-size: 11px; font-weight: 500; overflow-wrap: anywhere; }
 .planet-host { display: block; margin-top: 4px; color: #91a3ba; font: 9px var(--mono); line-height: 1.4; overflow-wrap: anywhere; }
@@ -104,6 +110,12 @@ main { padding-top: 20px; }
 .detail-grid strong { overflow: hidden; color: #d6e0ee; text-overflow: ellipsis; white-space: nowrap; font: 11px var(--mono); }
 .detail-coordinate { display: flex; flex-direction: column; gap: 5px; margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); }
 .detail-coordinate code { color: #a8b8cb; font: 10px var(--mono); }
+.stellar-properties { margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); }
+.stellar-properties h3 { margin: 0 0 11px; color: #a7b6c9; font: 10px var(--mono); letter-spacing: .08em; }
+.stellar-property-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; }
+.stellar-property { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.stellar-property span { color: #a2b1c6; font: 10px var(--mono); letter-spacing: .035em; }
+.stellar-property strong { overflow: hidden; color: #e0e8f2; text-overflow: ellipsis; white-space: nowrap; font: 12px var(--mono); }
 .catalog-panel { min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; overflow: hidden; padding: 17px 0 0; background: linear-gradient(180deg, rgba(13, 21, 34, .94), rgba(10, 17, 29, .98)); }
 .catalog-heading { display: flex; align-items: end; justify-content: space-between; padding: 0 18px 12px; }
 .catalog-heading h2 { margin: 6px 0 0; font-size: 14px; letter-spacing: -.015em; font-weight: 500; }

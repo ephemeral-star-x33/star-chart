@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="app.css?v=companion-orbits-1" />
   </head>
   <body>
     <div class="app-shell">
@@ -71,6 +71,10 @@
                 <div><span>DECLINATION</span><strong id="detail-dec">—</strong></div>
               </div>
               <div class="detail-coordinate"><span>POSITION FROM SOL</span><code id="detail-position">x — &nbsp; y — &nbsp; z —</code></div>
+              <section class="stellar-properties" aria-label="Stellar properties">
+                <h3>STELLAR PROPERTIES</h3>
+                <div class="stellar-property-grid" id="stellar-property-grid"></div>
+              </section>
             </section>
             <section class="component-panel" id="component-panel" aria-live="polite" hidden>
               <div class="component-heading"><p class="panel-kicker" id="component-system-type">MULTIPLE STAR SYSTEM</p><h3>Known Companions</h3></div>
@@ -91,6 +95,6 @@
 
       </main>
     </div>
-    <script src="app.js" defer></script>
+    <script src="app.js?v=companion-orbits-1" defer></script>
   </body>
 </html>
