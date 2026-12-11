@@ -11,6 +11,28 @@
   const loading = document.querySelector("#loading");
   const labelMode = document.querySelector("#label-mode");
 
+  const detailsPanel = document.querySelector(".details-panel");
+  const catalogPanel = document.querySelector(".catalog-panel");
+  const detailsBackdrop = document.querySelector("main > .details-backdrop");
+  const detailsClose = document.querySelector(".details-close");
+  const catalogClose = document.querySelector(".catalog-close");
+  const catalogFab = document.querySelector("main > .catalog-fab");
+  const detailsFab = document.querySelector("main > .details-fab");
+  const mobileMedia = window.matchMedia("(max-width: 850px)");
+  let isMobile = mobileMedia.matches;
+
+  /* Wrap the two FABs in a centered button group (mobile only) */
+  const mainEl = document.querySelector("main");
+  const btnGroup = document.createElement("div");
+  btnGroup.className = "mobile-button-group";
+  const correctCatalogFab = document.querySelector("main > .catalog-fab");
+  const correctDetailsFab = document.querySelector("main > .details-fab");
+  if (correctCatalogFab && correctDetailsFab) {
+    btnGroup.appendChild(correctCatalogFab);
+    btnGroup.appendChild(correctDetailsFab);
+    mainEl.appendChild(btnGroup);
+  }
+
   const colors = { red: "#fb6f7a", amber: "#dda05e", white: "#e3eaf5", blue: "#72c6dc" };
   const typeLabels = {
     blue: "Main Sequence Star",
@@ -384,7 +406,35 @@
     });
   }
 
-  function select(system) {
+  function openSheet(kind) {
+    detailsPanel.classList.remove("is-open");
+    catalogPanel.classList.remove("is-open");
+    if (kind === "details") {
+      detailsPanel.classList.add("is-open");
+    } else {
+      catalogPanel.classList.add("is-open");
+    }
+    detailsBackdrop.style.display = "block";
+    document.body.classList.add("sheet-open");
+    updateFabVisibility();
+  }
+
+  function closeSheet() {
+    detailsPanel.classList.remove("is-open");
+    catalogPanel.classList.remove("is-open");
+    detailsBackdrop.style.display = "none";
+    document.body.classList.remove("sheet-open");
+    updateFabVisibility();
+  }
+
+  function updateFabVisibility() {
+    if (!isMobile) return;
+    const sheetOpen = detailsPanel.classList.contains("is-open") || catalogPanel.classList.contains("is-open");
+    catalogFab.style.display = sheetOpen ? "none" : "block";
+    detailsFab.style.display = sheetOpen ? "none" : (selected ? "block" : "none");
+  }
+
+  function select(system, userInitiated = false) {
     selected = system;
     document.querySelector("#selected-name").textContent = system.name;
     document.querySelector("#selected-subtitle").textContent = `${fullConstellation(system.constellation)} · ${typeLabels[typeFor(system)]}`;
@@ -404,6 +454,10 @@
     document.querySelector("#scene-coordinate").textContent = `${system.name} · ${coordinate(system.x)}, ${coordinate(system.y)}, ${coordinate(system.z)} ly`;
     render();
     updateList();
+    if (isMobile) {
+      detailsFab.classList.add("is-visible");
+      if (userInitiated) openSheet("details");
+    }
   }
 
   function renderStellarProperties(system) {
@@ -662,7 +716,7 @@
       const type = document.createElement("span"); type.className = "item-type"; type.textContent = `${system.spectral || "Star"} · ${fullConstellation(system.constellation)} · ${countLabels.join(" · ")}`;
       const distance = document.createElement("span"); distance.className = "item-distance"; distance.textContent = `${system.distance.toFixed(1)} ly`;
       copy.append(name, type); button.append(dot, copy, distance);
-      button.addEventListener("click", () => select(system));
+      button.addEventListener("click", () => select(system, true));
       list.append(button);
     });
     empty.hidden = filtered.length !== 0;
@@ -716,7 +770,7 @@
     if (lastPointer && !lastPointer.moved && event.type === "pointerup") {
       const rect = canvas.getBoundingClientRect();
       const target = findNearest(event.clientX - rect.left, event.clientY - rect.top);
-      if (target) select(target);
+      if (target) select(target, true);
     }
     dragging = null; lastPointer = null; canvas.classList.remove("dragging");
   }
@@ -737,7 +791,24 @@
   }, { passive: false });
   canvas.addEventListener("dblclick", resetView);
   window.addEventListener("resize", resize);
+  mobileMedia.addEventListener("change", () => {
+    isMobile = mobileMedia.matches;
+    if (!isMobile) {
+      closeSheet();
+      detailsFab.style.display = "none";
+      catalogFab.style.display = "none";
+    } else {
+      updateFabVisibility();
+    }
+  });
   document.querySelector("#reset-view").addEventListener("click", resetView);
+
+  detailsClose.addEventListener("click", closeSheet);
+  catalogClose.addEventListener("click", closeSheet);
+  detailsBackdrop.addEventListener("click", closeSheet);
+  catalogFab.addEventListener("click", () => openSheet("catalog"));
+  detailsFab.addEventListener("click", () => openSheet("details"));
+
   range.addEventListener("input", () => { rangeValue.textContent = `${range.value} ly`; updateList(); });
   labelMode.addEventListener("change", () => {
     labelModeValue = labelMode.value;
@@ -750,7 +821,7 @@
       updateList();
       const query = search.value.trim().toLocaleLowerCase();
       const exact = filtered.find(system => searchNamesBySystem.get(system.name)?.some(name => name.toLocaleLowerCase() === query) || system.name.toLocaleLowerCase() === query);
-      if (exact) select(exact);
+      if (exact) select(exact, true);
     }, 60);
   });
   window.addEventListener("keydown", event => {
@@ -770,7 +841,7 @@
       resize();
       updateList();
       const nearest = systems.find(system => system.name === "Proxima Centauri") || systems[0];
-      select(nearest);
+      select(nearest, false);
     })
     .catch(error => {
       loading.textContent = "Could not load the star catalog. Run this site through a local web server.";
