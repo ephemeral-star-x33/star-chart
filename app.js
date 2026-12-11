@@ -67,6 +67,8 @@
   let dpr = 1;
   let dragging = null;
   let lastPointer = null;
+  let activeTouches = new Map();
+  let pinchStart = null;
   let searchTimer = 0;
 
   function typeFor(system) {
@@ -742,11 +744,38 @@
     canvas.setPointerCapture(event.pointerId);
     hovered = null;
     canvas.classList.remove("has-star-hover");
+    activeTouches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+
+    // Pinch-to-zoom: second finger down on touch
+    if (event.pointerType === "touch" && activeTouches.size === 2) {
+      const [p1, p2] = [...activeTouches.values()];
+      pinchStart = {
+        distance: Math.hypot(p2.x - p1.x, p2.y - p1.y),
+        zoom: camera.zoom
+      };
+      dragging = null;
+      lastPointer = null;
+      canvas.classList.remove("dragging");
+      return;
+    }
+
     dragging = event.shiftKey || event.button === 1 || event.button === 2 ? "pan" : "orbit";
     lastPointer = { x: event.clientX, y: event.clientY, startX: event.clientX, startY: event.clientY, moved: false };
     canvas.classList.add("dragging");
   });
   canvas.addEventListener("pointermove", event => {
+    activeTouches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+
+    // Pinch-to-zoom: adjust zoom based on finger distance change
+    if (pinchStart && activeTouches.size === 2) {
+      const [p1, p2] = [...activeTouches.values()];
+      const distance = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+      const scale = distance / pinchStart.distance;
+      camera.zoom = Math.max(0.55, Math.min(8, pinchStart.zoom * scale));
+      render();
+      return;
+    }
+
     if (!dragging || !lastPointer) {
       if (event.pointerType === "mouse") {
         const rect = canvas.getBoundingClientRect();
@@ -767,6 +796,8 @@
     render();
   });
   function endDrag(event) {
+    activeTouches.delete(event.pointerId);
+    if (pinchStart && activeTouches.size < 2) pinchStart = null;
     if (lastPointer && !lastPointer.moved && event.type === "pointerup") {
       const rect = canvas.getBoundingClientRect();
       const target = findNearest(event.clientX - rect.left, event.clientY - rect.top);
